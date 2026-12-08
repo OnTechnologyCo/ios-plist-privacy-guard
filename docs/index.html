@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>iOS Plist &amp; Privacy Guard — Info.plist &amp; PrivacyInfo.xcprivacy Auditor</title>
+  <meta name="description" content="100% client-side Apple Info.plist and PrivacyInfo.xcprivacy App Store Connect & OWASP MASVS security and compliance auditor.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <div class="badge">Apple App Store · PrivacyInfo.xcprivacy · ATS · OWASP MASVS · 100% Client-Side</div>
+      <h1>iOS Plist &amp; Privacy Guard</h1>
+      <p class="subtitle">Audit <code>Info.plist</code> and <code>PrivacyInfo.xcprivacy</code> against 8 App Store Connect (ITMS-91053/91055) and OWASP MASVS rules — catching ATS bypasses, missing Required Reason codes, and ATT mismatches.</p>
+      <div class="actions">
+        <a class="btn primary" href="https://github.com/OnTechnologyCo/ios-plist-privacy-guard/releases/tag/v1.0.0" target="_blank" rel="noopener">Download CLI v1.0.0</a>
+        <a class="btn secondary" href="https://github.com/OnTechnologyCo/ios-plist-privacy-guard" target="_blank" rel="noopener">View on GitHub</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <div class="toolbar">
+        <h2>Interactive Info.plist &amp; PrivacyInfo.xcprivacy Auditor</h2>
+        <div class="btn-group">
+          <button id="loadVulnerableBtn" class="btn small" type="button">Load Rejection-Risk Plists</button>
+          <button id="loadHardenedBtn" class="btn small" type="button">Load AppStore-Ready Plists</button>
+        </div>
+      </div>
+
+      <div class="grid-two">
+        <div>
+          <label for="infoInput" class="field-label">Info.plist (XML)</label>
+          <textarea id="infoInput" rows="12" spellcheck="false" placeholder="Paste Info.plist XML here..."></textarea>
+        </div>
+        <div>
+          <label for="privacyInput" class="field-label">PrivacyInfo.xcprivacy (XML)</label>
+          <textarea id="privacyInput" rows="12" spellcheck="false" placeholder="Paste PrivacyInfo.xcprivacy XML here..."></textarea>
+        </div>
+      </div>
+
+      <div class="run-row">
+        <button id="auditBtn" class="btn primary" type="button">Audit iOS Plists</button>
+        <span id="metaBadge" class="meta-pill">Bundle ID: —</span>
+      </div>
+
+      <div id="scoreBanner" class="score-banner" role="status" aria-live="polite"></div>
+      <ul id="findingsList" class="findings-list"></ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>MIT Licensed · Built by <a href="https://github.com/OnTechnologyCo" target="_blank" rel="noopener">OnTechnologyCo</a> · Zero telemetry, zero server uploads.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

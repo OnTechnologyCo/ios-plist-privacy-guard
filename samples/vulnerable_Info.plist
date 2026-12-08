@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleIdentifier</key>
+    <string>com.acme.legacyios</string>
+    <key>NSAppTransportSecurity</key>
+    <dict>
+        <key>NSAllowsArbitraryLoads</key>
+        <true/>
+        <key>NSExceptionDomains</key>
+        <dict>
+            <key>legacy.acme.example</key>
+            <dict>
+                <key>NSExceptionAllowsInsecureHTTPLoads</key>
+                <true/>
+                <key>NSExceptionMinimumTLSVersion</key>
+                <string>TLSv1.0</string>
+            </dict>
+        </dict>
+    </dict>
+    <key>UIFileSharingEnabled</key>
+    <true/>
+    <key>NSCameraUsageDescription</key>
+    <string>TODO</string>
+    <key>LSApplicationQueriesSchemes</key>
+    <array>
+        <string>s1</string><string>s2</string><string>s3</string><string>s4</string>
+        <string>s5</string><string>s6</string><string>s7</string><string>s8</string>
+        <string>s9</string><string>s10</string><string>s11</string>
+    </array>
+</dict>
+</plist>
